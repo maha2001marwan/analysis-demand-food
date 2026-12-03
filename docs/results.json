@@ -1,0 +1,148 @@
+{
+  "rows": 456548,
+  "total_orders": 119557485,
+  "price_gt": 116101,
+  "n_out": 11272,
+  "n_pairs": 3597,
+  "n_short": 2350,
+  "avg_weekly": 824534.3793103448,
+  "revenue": 31922771040.11,
+  "avg_discount": 0.05719500266215987,
+  "promo_share": 0.14822975897386473,
+  "email_share": 0.08115247465764827,
+  "home_share": 0.10919990888143197,
+  "first10": 830448.8,
+  "last10": 746028.0,
+  "trend_pct": -0.10165683904895773,
+  "peak_week": 48,
+  "peak_val": 1303457,
+  "low_week": 62,
+  "low_val": 380065,
+  "weekly_cv": 0.15241364128927698,
+  "n_cat80": 5,
+  "n_cat": 14,
+  "n_meal80": 22,
+  "n_meal": 51,
+  "top_cat": "Beverages",
+  "top_cat_share": 0.33858628759211523,
+  "top3_cat": [
+    "Beverages",
+    "Rice Bowl",
+    "Sandwich"
+  ],
+  "top3_share": 0.6606978224742683,
+  "top_meal": 2290,
+  "top_meal_share": 0.08172054639657232,
+  "top10_share": 0.25925428257377614,
+  "best_center": 13,
+  "best_center_val": 4296545,
+  "worst_center": 91,
+  "worst_center_val": 425160,
+  "kw_p": 0.0014430980163603218,
+  "type_tbl": [
+    {
+      "type": "TYPE_A",
+      "sum": 68978517,
+      "count": 43,
+      "mean": 1604151.5581,
+      "share": 0.5769
+    },
+    {
+      "type": "TYPE_B",
+      "sum": 29996073,
+      "count": 15,
+      "mean": 1999738.2,
+      "share": 0.2509
+    },
+    {
+      "type": "TYPE_C",
+      "sum": 20582895,
+      "count": 19,
+      "mean": 1083310.2632,
+      "share": 0.1722
+    }
+  ],
+  "emailer": {
+    "pairs": 2830,
+    "pooled": 1.6504175233731204,
+    "median": 1.4213938384920604,
+    "p": 0.0,
+    "mean_with": 629.3421603150118,
+    "mean_without": 237.45019596537517
+  },
+  "homepage": {
+    "pairs": 2928,
+    "pooled": 1.5254467301476846,
+    "median": 1.2230718132068654,
+    "p": 0.0,
+    "mean_with": 589.9580869557055,
+    "mean_without": 233.60543697597834
+  },
+  "both_rows": 19231,
+  "both_share_of_email": 0.519055330634278,
+  "disc_beta": 1.5435940737515192,
+  "disc_10pp": 0.16691020755517139,
+  "email_adj": 0.7285191408590708,
+  "home_adj": 0.5192074251943732,
+  "disc_bins": {
+    "Higher price": -0.039445731721969524,
+    "No discount": -0.03928807856228966,
+    "0-10%": -0.04146468890518029,
+    "10-20%": 0.17454312325067023,
+    "20%+": 0.32658124405192224
+  },
+  "n_weeks": 145,
+  "cv_median": 0.4597840750632452,
+  "n_eligible": 51,
+  "n_priority": 14,
+  "priority_cv_min": 0.4819996932933283,
+  "priority_cv_max": 1.1037211131295546,
+  "priority_mean_min": 12061.655172413793,
+  "priority_mean_max": 67381.4,
+  "top_cv": [
+    {
+      "meal_id": 1971,
+      "mean": 39507.72,
+      "cv": 1.1,
+      "category": "Sandwich",
+      "cuisine": "Italian"
+    },
+    {
+      "meal_id": 2490,
+      "mean": 29673.0,
+      "cv": 0.94,
+      "category": "Salad",
+      "cuisine": "Italian"
+    },
+    {
+      "meal_id": 2290,
+      "mean": 67381.4,
+      "cv": 0.9,
+      "category": "Rice Bowl",
+      "cuisine": "Indian"
+    },
+    {
+      "meal_id": 1754,
+      "mean": 47021.1,
+      "cv": 0.89,
+      "category": "Sandwich",
+      "cuisine": "Italian"
+    },
+    {
+      "meal_id": 1727,
+      "mean": 32661.98,
+      "cv": 0.8,
+      "category": "Rice Bowl",
+      "cuisine": "Indian"
+    }
+  ],
+  "mae_rf": 87.85801022234371,
+  "mae_base": 110.33212446286532,
+  "mean_val_orders": 227.302032235459,
+  "top_features": {
+    "checkout_price": 0.257,
+    "category_Rice Bowl": 0.118,
+    "op_area": 0.107,
+    "base_price": 0.102
+  }
+}
