@@ -136,7 +136,7 @@
       "cuisine": "Indian"
     }
   ],
-  "mae_rf": 87.85801022234371,
+  "mae_rf": 87.85801022234372,
   "mae_base": 110.33212446286532,
   "mean_val_orders": 227.302032235459,
   "top_features": {
